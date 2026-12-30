@@ -16,3 +16,5 @@ def precio_mayor ():
     return mayor 
 
 print("El carro mas carro es", mayor_precio(), "con un total de", precio_mayor())
+
+def menor_precio ()
