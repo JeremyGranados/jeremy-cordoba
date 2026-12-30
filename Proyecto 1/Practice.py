@@ -1,18 +1,18 @@
-"""
-Voy a estar practicando, quiero sacar los promedios 
-"""
 
-primer_periodo = [88]
+"Lista de precio"
 
-segundo_periodo = [89]
+carros = {
+    "bmw": 250000,
+    "toyota": 180000,
+    "Hyundai": 170000,
+}
 
-tercer_periodo = [80]
+def mayor_precio ():
+    mas_caro = max (carros, key=carros.get)
+    return mas_caro
 
+def precio_mayor ():
+    mayor = max (carros.values())
+    return mayor 
 
-def calcular_promedio():
-    notas = primer_periodo + segundo_periodo + tercer_periodo
-    promedio = sum(notas) / len(notas)
-    print("El total de las tres notas, su promedio final es", f"{promedio:.2f}")
-
-
-calcular_promedio()
+print("El carro mas carro es", mayor_precio(), "con un total de", precio_mayor())
