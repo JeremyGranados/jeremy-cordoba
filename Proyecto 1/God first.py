@@ -1,4 +1,6 @@
 
+import matplotlib.pyplot as plt
+
 def presencia():
     Dios = input("Crees en Dios: ").strip().lower()
     if Dios in ("si", "s"):
@@ -28,7 +30,5 @@ def versiculo_2():
 presencia()
 versiculo()
 versiculo_2()
-final = int(input("Coloca un 7: "))
-print("Gracias por tu respuesta te deseo un feliz 2027 muy bendecido")
 
     
