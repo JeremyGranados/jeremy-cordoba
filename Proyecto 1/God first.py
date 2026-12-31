@@ -1,5 +1,4 @@
 
-import matplotlib.pyplot as plt
 
 def presencia():
     Dios = input("Crees en Dios: ").strip().lower()
