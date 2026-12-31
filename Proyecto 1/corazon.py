@@ -14,6 +14,17 @@ def dibujar_corazon():
     - 2 * np.cos(3 * t)
     - np.cos(4 * t)
 )
-    plt.figure(figsize = (7, 7),  facecolor = ("red"))
+    plt.figure(figsize = (7, 7),  facecolor = ("white"))
     ax = plt.gca()
-    ax.set_facecolor("red")
+    ax.set_facecolor("white")
+    plt.fill (x, y, color = "red")
+    plt.plot(x, y, linewidth = 3, color= "red")
+    
+    plt.text (0, 0, "Jesus Loves You ", color = "white", fontsize=18, fontweight= "bold", fontname = "Arial", ha= "center", va= "center")
+    
+    plt.axis("equal")
+    plt.axis ("off")
+    
+    plt.show()
+
+dibujar_corazon ()

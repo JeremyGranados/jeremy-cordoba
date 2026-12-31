@@ -1,4 +1,4 @@
-
+from corazon import dibujar_corazon
 
 def presencia():
     Dios = input("Crees en Dios: ").strip().lower()
