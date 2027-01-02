@@ -31,5 +31,7 @@ def dibujar_corazon(ruta= RUTA):
     plt.savefig (ruta)
     plt.show ()
 
-dibujar_corazon ()
 
+
+if __name__== "__main__":
+    dibujar_corazon (RUTA)

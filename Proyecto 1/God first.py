@@ -1,4 +1,5 @@
 
+from corazon import dibujar_corazon
 
 def presencia():
     Dios = input("Crees en Dios: ").strip().lower()
@@ -25,9 +26,15 @@ def versiculo_2():
         print("Salmo 37:5")
         print("Encomienda al Señor tu camino; confía en él, y él actuará.")
 
+def numero ():
+    numero_7 = input("Colocar un 7" ).strip()
+    if numero_7 == ("7"):
+        dibujar_corazon ()
+    else:
+        print("Colocar solo el numero 7:" )
 
 presencia()
 versiculo()
 versiculo_2()
-
+numero ()
     
