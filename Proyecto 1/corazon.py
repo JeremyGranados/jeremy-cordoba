@@ -2,9 +2,13 @@
 
 import matplotlib.pyplot as plt
 import numpy as np
+from pathlib import Path
+
+RUTA = Path("corazon.png")
 
 
-def dibujar_corazon():
+def dibujar_corazon(ruta= RUTA):
+    
     t = np.linspace(0, 2 * np.pi, 1000)
     x =  16 * np.sin(t) ** 3
     y =  (
@@ -24,7 +28,8 @@ def dibujar_corazon():
     
     plt.axis("equal")
     plt.axis ("off")
-    
-    plt.show()
+    plt.savefig (ruta)
+    plt.show ()
 
 dibujar_corazon ()
+
