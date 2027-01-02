@@ -27,7 +27,7 @@ def versiculo_2():
         print("Encomienda al Señor tu camino; confía en él, y él actuará.")
 
 def numero ():
-    numero_7 = input("Colocar un 7" ).strip()
+    numero_7 = input("Colocar un 7: " ).strip()
     if numero_7 == ("7"):
         dibujar_corazon ()
     else:
